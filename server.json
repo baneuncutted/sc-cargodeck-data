@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sccargodeck/mcp",
+  "title": "SC CargoDeck",
+  "description": "Star Citizen live trade routes, UEX commodity prices, stations, ships, blueprints & mining data.",
+  "version": "1.1.0",
+  "websiteUrl": "https://sccargodeck.com/mcp",
+  "icons": [
+    {
+      "src": "https://sccargodeck.com/favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://sccargodeck.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sccargodeck.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+commodity,patch,period_days,median_buy_auec,median_sell_auec,best_buy_auec,best_buy_station,best_buy_system,best_sell_auec,best_sell_station,best_sell_system,best_margin_auec,change_30d_pct,volatility_pct,stability,terminals,samples,player_scans
+Waste,5.0.0,30,229,240,115,MIC-L5 Modern Icarus Station,Stanton,450,Everus Harbor,Stanton,335,8.3,12.5,volatile,71,945,72
+Processed Food,5.0.0,30,1202,1500,1202,Canard View,Pyro,1500,Rayari Deltana Research Outpost,Stanton,298,0,0,stable,76,873,45
+Scrap,5.0.0,30,2990,3500,2749,HUR-L5 High Course Station,Stanton,3700,Rappel,Stanton,951,0,2.9,moderate,54,857,73
+Stims,5.0.0,30,4295,5500,3886,Starlight Service Station,Pyro,5900,HUR-L3 Thundering Express Station,Stanton,2014,5.7,3.6,moderate,60,826,47
+Distilled Spirits,5.0.0,30,1574,1900,1312,Gaslight,Pyro,2000,Pyro Gateway,Stanton,688,0,0,stable,59,783,49
+Medical Supplies,5.0.0,30,3607,5200,3343,Rayari Anvik Research Outpost,Stanton,5800,HUR-L2 Faithful Dream Station,Stanton,2457,0,5.8,moderate,49,735,64
+Dolivine,5.0.0,30,,150000,,,,160000,Shubin Mining Facility SM0-18,Stanton,,0,0,stable,62,708,33
+Hydrogen,5.0.0,30,782,1100,708,Gaslight,Pyro,1100,Nyx Gateway,Stanton,392,10,9.1,volatile,34,677,49
+Hephaestanite,5.0.0,30,3966,4600,3303,Rod's Fuel 'N Supplies,Pyro,5700,MIC-L5 Modern Icarus Station,Stanton,2397,0,4.3,moderate,36,652,62
+Construction Materials,5.0.0,30,8640,12000,8640,Levski,Nyx,13000,ARC-L3 Modern Express Station,Stanton,4360,0,0,stable,37,568,39
+Recycled Material Composite,5.0.0,30,7587,7200,5998,Jackson's Swap,Pyro,8500,Seer's Canyon,Pyro,2502,0,6.9,moderate,50,566,34
+Iron,5.0.0,30,2708,3400,2349,Levski,Nyx,3900,Endgame,Pyro,1551,0,5.9,moderate,44,559,43
+Aluminum,5.0.0,30,3128,3600,2584,Rod's Fuel 'N Supplies,Pyro,3800,Area18,Stanton,1216,2.8,5.6,moderate,35,558,36
+Nitrogen,5.0.0,30,2439,3000,2242,Endgame,Pyro,3900,ARC-L4 Faint Glen Station,Stanton,1658,0,0,stable,35,555,43
+Quartz,5.0.0,30,3563,4400,2964,Shubin Mining Facility SM0-10,Stanton,5500,Nyx Gateway,Stanton,2536,0,4.5,moderate,35,538,34
+Compboard,5.0.0,30,28114,27000,26460,Rayari Kaltag Research Outpost,Stanton,37000,Shubin Mining Facility SM0-22,Stanton,10540,-3.6,3.7,moderate,52,528,29
+Copper,5.0.0,30,3198,3700,2660,Megumi Refueling,Pyro,4300,Rod's Fuel 'N Supplies,Pyro,1640,0,4.1,moderate,31,518,39
+Astatine,5.0.0,30,2760,3500,2649,ARC-L3 Modern Express Station,Stanton,4100,Nyx Gateway,Stanton,1451,0,2.9,moderate,34,502,30
+Fluorine,5.0.0,30,1090,1200,919,Gaslight,Pyro,1400,Stanton Gateway,Pyro,481,0,2.1,stable,27,489,30
+Agricium,5.0.0,30,8379,10000,6840,Endgame,Pyro,11000,ARC-L3 Modern Express Station,Stanton,4160,0,0,stable,33,485,44
+Corundum,5.0.0,30,3015,3700,2508,Shubin Mining Facility SAL-5,Stanton,4400,Rod's Fuel 'N Supplies,Pyro,1892,0,5.4,moderate,27,483,43
+Laranite,5.0.0,30,7400,8500,7047,ArcCorp Mining Area 056,Stanton,9200,Stanton Gateway,Nyx,2153,0,2.4,stable,26,448,38
+Carbon,5.0.0,30,269,370,235,Checkmate,Pyro,420,Terra Gateway,Stanton,185,5.7,5.4,moderate,19,444,34
+Aphorite,5.0.0,30,,100000,,,,110000,ArcCorp Mining Area 048,Stanton,,0,10,volatile,44,443,21
+Titanium,5.0.0,30,7315,8300,6699,Shubin Mining Facility SAL-5,Stanton,10000,Megumi Refueling,Pyro,3301,0,0,stable,30,434,31
+Hadanite,5.0.0,30,,540000,,,,600000,ArcCorp Mining Area 048,Stanton,,5.6,7.4,moderate,45,428,14
+Agricultural Supplies,5.0.0,30,1122,1300,1015,Dudley & Daughters,Pyro,1600,Levski,Nyx,585,3.8,7.7,moderate,22,413,32
+Party Favors,5.0.0,30,,4900,,,,5100,Baijini Point,Stanton,,0,4.1,moderate,25,408,28
+Methane,5.0.0,30,3033,3700,2745,Gaslight,Pyro,3700,Lorville,Stanton,955,0,5.4,moderate,25,396,31
+Quantum Fuel,5.0.0,30,1760,1600,1760,Levski,Nyx,1600,Ruin Station,Pyro,,0,0,stable,22,392,32
+Hydrogen Fuel,5.0.0,30,782,740,782,Levski,Nyx,740,Ruin Station,Pyro,,0,0,stable,22,389,33
+Omnapoxy,5.0.0,30,3779,4500,3237,Patch City,Pyro,5000,Seraphim Station,Stanton,1763,0,6.7,moderate,26,388,26
+Silicon,5.0.0,30,1964,2400,1777,Megumi Refueling,Pyro,2900,Patch City,Pyro,1123,0,0,stable,19,383,24
+Chlorine,5.0.0,30,1204,1500,1162,Seraphim Station,Stanton,1700,Terra Gateway,Stanton,538,0,0,stable,22,381,23
+Ship Noise Countermeasures,5.0.0,30,8585,,8585,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,377,33
+Pressurized Ice,5.0.0,30,4536,5200,4536,Ruin Station,Pyro,5500,Jackson's Swap,Pyro,964,2,1.9,stable,32,364,32
+Beryl,5.0.0,30,15390,20000,15390,Levski,Nyx,22000,HUR-L1 Green Glade Station,Stanton,6610,0,5,moderate,26,358,31
+Tin,5.0.0,30,3289,4000,3289,Nyx Gateway,Stanton,4600,Dudley & Daughters,Pyro,1311,0,5,moderate,25,355,23
+Ship Decoy Countermeasures,5.0.0,30,4293,,4293,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,352,29
+Audio-Visual Equipment,5.0.0,30,25004,35000,25004,Seer's Canyon,Pyro,46000,HDMS-Lathan,Stanton,20996,0,5.7,moderate,37,349,23
+Ship Ammunition - Size 1,5.0.0,30,6868,,6068,Ruin Station,Pyro,,,,,0,0,stable,22,340,9
+Tungsten,5.0.0,30,8265,10000,8265,ArcCorp Mining Area 045,Stanton,12000,Megumi Refueling,Pyro,3735,0,10,volatile,23,337,17
+Ship Ammunition - Size 2,5.0.0,30,7126,,7126,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,334,9
+Degnous Root,5.0.0,30,44737,63000,44156,Shepherd's Rest,Pyro,63000,ARC-L2 Lively Pathway Station,Stanton,18844,6.8,0,stable,23,332,20
+Ship Ammunition - Size 3,5.0.0,30,7384,,7384,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,328,5
+Year of the Rat Envelope,5.0.0,30,,2000000,,,,2200000,Orison,Stanton,,0,0,stable,15,327,15
+Ship Ammunition - Size 4,5.0.0,30,7641,,7641,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,322,7
+Luminalia Gift,5.0.0,30,,5000000,,,,5500000,Nyx Gateway,Stanton,,0,0,stable,15,319,5
+Ship Ammunition - Size 5,5.0.0,30,7985,,7985,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,317,6
+Borase,5.0.0,30,,27000,,,,33000,Gaslight,Pyro,,0,3.7,moderate,27,314,18
+DynaFlex,5.0.0,30,1603,1900,1350,Starlight Service Station,Pyro,1900,Baijini Point,Stanton,550,0,0,stable,15,308,23
+Ship Ammunition - Size 7,5.0.0,30,8671,,8671,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,307,5
+Ship Ammunition - Size 6,5.0.0,30,8328,,8328,Lorville · L19 Residences,Stanton,,,,,0,0,stable,22,304,5
+Gold,5.0.0,30,27550,30000,24360,HDMS-Anderson,Stanton,31000,Area18,Stanton,6640,0,3.3,moderate,27,303,21
+Glacosite,5.0.0,30,,100000,,,,120000,HDMS-Edmond,Stanton,,0,0,stable,22,294,16
+Ammonia,5.0.0,30,783,1000,747,Megumi Refueling,Pyro,1000,Lorville,Stanton,253,0,0,stable,12,293,22
+Feynmaline,5.0.0,30,,350000,,,,390000,HDMS-Anderson,Stanton,,0,2.9,moderate,22,292,17
+Argon,5.0.0,30,316,440,300,Megumi Refueling,Pyro,490,Everus Harbor,Stanton,190,11.4,11.4,volatile,15,291,20
+Thermalfoam,5.0.0,30,5088,6300,5088,Hickes Research Outpost,Stanton,7000,MIC-L4 Red Crossroads Station,Stanton,1912,0,3.2,moderate,18,284,15
+Helium,5.0.0,30,772,1100,727,Ruin Station,Pyro,1200,Dudley & Daughters,Pyro,473,-9.1,9.1,volatile,17,283,17
+Bioplastic,5.0.0,30,6538,7700,6299,Rayari Anvik Research Outpost,Stanton,8600,Orbituary,Pyro,2301,0,5.2,moderate,29,280,16
+Potassium,5.0.0,30,452,560,396,Orbituary,Pyro,700,Levski,Nyx,304,0,0,stable,15,278,18
+Steel,5.0.0,30,1376,1975,1376,Everus Harbor,Stanton,2200,Levski,Nyx,824,5.3,3.8,moderate,14,274,12
+Human Food Bars,5.0.0,30,416,490,324,Grim HEX,Stanton,580,Fallow Field,Pyro,256,0,0,stable,19,272,18
+Mercury,5.0.0,30,744,1000,715,Checkmate,Pyro,1100,Ruin Station,Pyro,385,0,0,stable,12,271,23
+Beradom,5.0.0,30,,150000,,,,170000,HDMS-Anderson,Stanton,,0,0,stable,18,269,16
+Bexalite,5.0.0,30,23940,29000,23556,Bueno Ravine,Pyro,33000,Sacren's Plot,Pyro,9444,0,3.4,moderate,24,256,18
+Iodine,5.0.0,30,9334,11000,9334,Deakins Research Outpost,Stanton,12000,Rayari McGrath Research Outpost,Stanton,2666,1,5.1,moderate,19,254,17
+Diamond,5.0.0,30,5759,7700,5484,Rat's Nest,Pyro,8600,ARC-L5 Yellow Core Station,Stanton,3116,0,1.3,stable,21,235,19
+Carbon-Silk,5.0.0,30,17942,20000,17254,Sacren's Plot,Pyro,21000,Rod's Fuel 'N Supplies,Pyro,3746,0,0,stable,18,221,15
+Fresh Food,5.0.0,30,21614,25000,20821,Shepherd's Rest,Pyro,29000,HDMS-Hadley,Stanton,8179,0,4,moderate,27,218,8
+Revenant Tree Pollen,5.0.0,30,967,1300,967,Ruin Station,Pyro,1400,New Babbage,Stanton,433,0,7.7,moderate,17,211,19
+Souvenirs,5.0.0,30,,19000,,,,22000,Baijini Point,Stanton,,15.2,15.8,volatile,11,208,13
+Cobalt,5.0.0,30,19140,20000,17600,Bueno Ravine,Pyro,22000,Shubin Mining Facility SCD-1,Stanton,4400,5,5,moderate,21,205,15
+Taranite,5.0.0,30,21924,27000,18792,Samson & Son's Salvage Center,Stanton,28000,New Babbage,Stanton,9208,0,3.7,moderate,21,201,12
+Marok Gem,5.0.0,30,,50000,,,,63000,MIC-L4 Red Crossroads Station,Stanton,,37.5,20,volatile,15,189,10
+Janalite,5.0.0,30,,1550000,,,,1800000,Seraphim Station,Stanton,,6.7,16.1,volatile,17,188,6
+Dymantium,5.0.0,30,20528,23000,17480,Rustville,Pyro,31000,Bueno Ravine,Pyro,13520,0,4.3,moderate,20,186,14
+Riccite,5.0.0,30,,67000,,,,91000,ArcCorp Mining Area 141,Stanton,,0,1.5,stable,18,186,10
+Stileron,5.0.0,30,122850,140000,122850,Bueno Ravine,Pyro,160000,Levski,Nyx,37150,0,0,stable,22,182,2
+Altruciatoxin,5.0.0,30,4814,6400,4814,Rat's Nest,Pyro,7100,CRU-L4 Shallow Fields Station · Locker Room,Stanton,2286,0,1.6,stable,20,181,10
+Neon,5.0.0,30,14206,19000,14206,Rustville,Pyro,19000,Samson & Son's Salvage Center,Stanton,4794,0,0,stable,22,179,9
+Ranta Dung,5.0.0,30,33206,38000,33206,HDMS-Norgaard,Stanton,43000,Rayari Deltana Research Outpost,Stanton,9794,5.6,5.3,moderate,13,157,5
+Golden Medmon,5.0.0,30,51415,54000,51415,Shepherd's Rest,Pyro,71000,Ashland,Pyro,19585,0,0,stable,13,152,9
+Quantainium,5.0.0,30,,150000,,,,170000,Orison,Stanton,,0,6.7,moderate,14,148,8
+Prota,5.0.0,30,,68000,,,,76000,Levski,Nyx,,17.2,11.8,volatile,11,145,5
+Sunset Berries,5.0.0,30,66490,79000,65626,Shepherd's Rest,Pyro,88000,Fallow Field,Pyro,22374,0,0,stable,14,143,6
+Atlasium,5.0.0,30,72214,89000,72214,Rustville,Pyro,100000,Bueno Ravine,Pyro,27786,0,0.6,stable,13,136,8
+Xa'Pyen,5.0.0,30,3149,4800,3149,Gaslight,Pyro,6400,MIC-L3 Endless Odyssey Station,Stanton,3251,0,0,stable,9,136,5
+E'tam,5.0.0,30,17721,23000,16295,Ashland,Pyro,30000,Devlin Scrap & Salvage,Stanton,13705,0,0,stable,16,132,4
+SLAM,5.0.0,30,,36000,,,,48000,CRU-L5 Beautiful Glen Station · Maintenance Room,Stanton,,0,0,stable,17,128,4
+Diamond Laminate,5.0.0,30,66880,80000,66880,Canard View,Pyro,100000,Jackson's Swap,Pyro,33120,15,0,stable,10,112,8
+Torite,5.0.0,30,,7700,,,,8500,Port Tressler,Stanton,,0,10.4,volatile,6,107,4
+Kopion Horn,5.0.0,30,,32000,,,,50000,The Golden Riviera,Pyro,,0,0,stable,9,105,5
+Organics,5.0.0,30,10232,12000,9257,Rustville,Pyro,14000,Deakins Research Outpost,Stanton,4743,9.1,8.3,volatile,12,104,11
+Heart of the Woods,5.0.0,30,,35000,,,,38000,Ruin Station,Pyro,,0,0,stable,7,103,7
+Amioshi Plague,5.0.0,30,17389,24000,17389,Ashland,Pyro,27000,Seraphim Station,Stanton,9611,0,0,stable,10,99,0
+Ship Ammunition,5.0.0,30,5,12,5,Everus Harbor,Stanton,12,New Babbage,Stanton,7,0,0,stable,9,99,9
+Ouratite,5.0.0,30,,46000,,,,46000,Levski,Nyx,,0,0,stable,7,99,1
+Aslarite,5.0.0,30,,5100,,,,5100,Area18,Stanton,,0,0,stable,7,98,1
+Lindinium,5.0.0,30,,46000,,,,51000,Orison,Stanton,,-6.5,6.5,moderate,6,83,1
+WiDoW,5.0.0,30,5929,7200,5929,Rat's Nest,Pyro,8500,Brio's Breaker Yard,Stanton,2571,-1.4,5.6,moderate,12,77,1
+Partillium,5.0.0,30,82192,90000,82192,Sacren's Plot,Pyro,98000,Jackson's Swap,Pyro,15808,0,0,stable,10,68,3
+Savrilium,5.0.0,30,,110000,,,,150000,The Golden Riviera,Pyro,,0,0,stable,7,66,2
+Neograph,5.0.0,30,,97000,,,,100000,Rayari Cantwell Research Outpost,Stanton,,0,0,stable,10,62,0
+Pitambu,5.0.0,30,49114,63000,49114,Shepherd's Rest,Pyro,66000,Sacren's Plot,Pyro,16886,0,0,stable,6,59,0
+Revenant Pod,5.0.0,30,,11000,,,,11000,Seraphim Station,Stanton,,0,0,stable,6,56,0
+Sadaryx,5.0.0,30,,500000,,,,500000,Area18,Stanton,,0,0,stable,4,51,0
+Maze,5.0.0,30,,230000,,,,230000,Samson & Son's Salvage Center,Stanton,,0,0,stable,10,45,0
+Tritium,5.0.0,30,15769,35000,15769,Hickes Research Outpost,Stanton,35000,Endgame,Pyro,19231,0,0,stable,4,42,1
+Gasping Weevil Eggs,5.0.0,30,46408,59000,46400,Fallow Field,Pyro,78000,Brio's Breaker Yard,Stanton,31600,12.7,5.1,moderate,7,32,0
+Jaclium (Ore),5.0.0,30,,22000000,,,,23000000,HDMS-Norgaard,Stanton,,-2.2,0,stable,3,18,0
+Osoian Hides,5.0.0,30,283500,870000,283500,The Golden Riviera,Pyro,870000,Devlin Scrap & Salvage,Stanton,586500,,0,stable,2,15,0
+Borase (Ore),5.0.0,30,5520,14000,5520,ArcCorp Mining Area 061,Stanton,14000,People's Service Station Theta,Nyx,8480,,0,stable,2,12,1
+Saldynium (Ore),5.0.0,30,,34000000,,,,34000000,ArcCorp Mining Area 045,Stanton,,0,0,stable,1,12,0
+CK13-GID Seed Blend,5.0.0,30,2500,7100,2500,Ashland,Pyro,8800,Chawla's Beach,Pyro,6300,,1.4,stable,2,11,0
+LifeCure Medsticks,5.0.0,30,574,1400,574,Ashland,Pyro,1400,Chawla's Beach,Pyro,826,,0,stable,2,10,0
+Elespo,5.0.0,30,6000,15000,6000,Chawla's Beach,Pyro,15000,Ashland,Pyro,9000,,0,stable,2,9,0
+Copper (Ore),5.0.0,30,,1200,,,,1200,Rappel,Stanton,,0,0,stable,3,9,0
+Inert Materials,5.0.0,30,,4,,,,4,Ruin Station,Pyro,,,0,stable,1,9,0
+Iron (Ore),5.0.0,30,,1000,,,,1000,Rappel,Stanton,,0,0,stable,3,9,0
+HexaPolyMesh Coating,5.0.0,30,,1,,,,1,Ruin Station,Pyro,,,0,stable,1,8,0
+DCSR2,5.0.0,30,,1200,,,,1200,Grim HEX,Stanton,,,0,stable,1,7,0
+Funt Cryptokey (Recalled),5.0.0,30,,240000,,,,360000,Lorville,Stanton,,,0,stable,3,4,0
+Icepick Cryptokey (Recalled),5.0.0,30,,260000,,,,390000,New Babbage,Stanton,,,0,stable,3,4,0
+Re-Authorizer Cryptokey (Recalled),5.0.0,30,,190000,,,,190000,Levski,Nyx,,,0,stable,3,4,0
+Walesko Cryptokey (Recalled),5.0.0,30,,200000,,,,200000,Levski,Nyx,,,0,stable,3,4,0

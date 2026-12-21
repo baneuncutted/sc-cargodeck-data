@@ -1,0 +1,33 @@
+name: Monthly Market Snapshot
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch live market report from SC CargoDeck
+        run: |
+          MONTH=$(date -u +%Y-%m)
+          mkdir -p "data/$MONTH" latest
+          curl -fsSL "https://sccargodeck.com/api/market-report.json" -o "data/$MONTH/market-report.json"
+          curl -fsSL "https://sccargodeck.com/api/market-report.csv" -o "data/$MONTH/market-report.csv"
+          curl -fsSL "https://sccargodeck.com/.well-known/mcp/server.json" -o server.json
+          cp "data/$MONTH/market-report.json" latest/market-report.json
+          cp "data/$MONTH/market-report.csv" latest/market-report.csv
+      - name: Commit updated snapshot
+        run: |
+          MONTH=$(date -u +%Y-%m)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data latest server.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Monthly market snapshot $MONTH"
+          git push
